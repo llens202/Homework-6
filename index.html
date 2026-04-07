@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 400px;
+            height: 400px;
+            table-layout: fixed;
+            border: 5px solid black;
+            margin: 0px auto;
+            
+        }
+td {
+    border: 5px solid black;
+    padding: 0px;
+    width: 50px;
+    height: 50px;
+    box-sizing: border-box;
+}
+
+.red { background-color: red; }
+.yellow { background-color: yellow; }
+.blue { background-color: blue; }
+.black { background-color: black; }
+       
+    </style>
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <td colspan="2" style="width: 100px"></td>
+            <td colspan="3" style="width: 150px"></td>
+            <td colspan="4" style= "width: 140px;" class="yellow"></td>
+            <td rowspan="6" style="width: 30px;"></td>
+        </tr>
+        <tr>
+            <td rowspan="2"></td>
+            <td colspan="4" rowspan="4" class="red"></td>
+            <td colspan="4" rowspan="2" style="height: 100px;" class="yellow"></td>
+            
+        </tr>
+        <tr></tr>
+
+        <tr>
+            <td rowspan="3"></td>
+            <td colspan="2" rowspan="2"></td>
+            <td colspan="2" rowspan="2" style="height: 100px;">
+       </td>
+        <tr></tr>
+
+        <tr>
+            <td colspan="2" rowspan="2" class="black"></td>
+            <td colspan="2"></td>
+            <td colspan="4"></td>
+        </tr>
+
+        <tr>
+            <td rowspan="3" class="yellow"></td>
+            <td colspan=2></td>
+            <td colspan="4" rowspan="2" class="blue"></td>
+            <td rowspan="3" class="red"></td>
+        </tr>
+
+        <tr>
+            <td colspan="2" rowspan="2"></td>
+            <td colspan="2" class="black"></td>
+        </tr>
+        <tr>
+            <td colspan="6" style="height: 15px;"></td>
+        </tr>
+       
+    </table>
+    
+</body>
+</html>
